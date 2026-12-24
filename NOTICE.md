@@ -4,7 +4,7 @@ This repository mixes two licenses, kept deliberately separate so the whole
 thing is clean for closed-source / commercial / cloud-render use.
 
 ## Tool code & shaders — MIT
-See `LICENSE`. © 2026 Agile Lens. The skin shader derives from
+See `LICENSE`. © 2026 Alex Coulombe Presents. The skin shader derives from
 **MatMADNESS HumanShaders** (MIT), which build on
 RustyRoboticsBV/GodotStandardLightShader. The procedural **eye** shaders
 (`addons/eyeball_shader/`) are **blackears/godot_eyeball_shader** by Mark McKay
